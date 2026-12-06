@@ -67,3 +67,4 @@ Each script prints the number of patients treated and the timetable of each mach
 ## Licence
 
 MIT (see `LICENSE`).
+
